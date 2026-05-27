@@ -60,7 +60,7 @@ flutter run
 * Web
 * Windows
 * macOS
-* Linux
+
 
 ---
 
